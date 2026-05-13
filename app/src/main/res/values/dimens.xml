@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Auth screens: horizontal inset scales with smallest-width (see sw600dp / sw840dp). -->
+    <dimen name="auth_screen_edge_padding">20dp</dimen>
+    <dimen name="auth_form_max_width">560dp</dimen>
+
+    <!-- TestApp wordmark: top-start of screen; main forms scroll centered below. -->
+    <dimen name="auth_brand_top_left_margin_top">12dp</dimen>
+    <dimen name="auth_brand_top_left_margin_start">16dp</dimen>
+    <dimen name="auth_brand_top_left_icon_size">32dp</dimen>
+    <dimen name="auth_brand_top_left_icon_corner">8dp</dimen>
+    <dimen name="auth_brand_top_left_icon_padding">6dp</dimen>
+    <dimen name="auth_brand_top_left_wordmark_after_icon">8dp</dimen>
+    <!-- Scroll area top padding so centered content clears the wordmark row. -->
+    <dimen name="auth_content_clearance_below_brand">52dp</dimen>
+
+    <!-- Splash: wordmark top-start; hero + tagline centered between top and progress. -->
+    <dimen name="splash_brand_top_margin">48dp</dimen>
+    <dimen name="splash_logo_card_size">104dp</dimen>
+    <dimen name="splash_logo_icon_inner_size">72dp</dimen>
+    <dimen name="splash_title_below_logo_spacing">20dp</dimen>
+    <dimen name="splash_tagline_horizontal_margin">40dp</dimen>
+    <dimen name="splash_wordmark_margin_top">20dp</dimen>
+    <dimen name="splash_wordmark_margin_start">20dp</dimen>
+</resources>

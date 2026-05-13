@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Auth screens (light, matches splash purple accent) -->
+    <color name="auth_screen_background">#FFF7F4FF</color>
+
+    <!-- Splash (dark hero) -->
+    <color name="splash_gradient_start">#FF0B1020</color>
+    <color name="splash_gradient_mid">#FF1B1540</color>
+    <color name="splash_gradient_end">#FF2D0F52</color>
+    <color name="splash_accent">#FFB388FF</color>
+    <color name="splash_text_primary">#FFF8FAFF</color>
+    <color name="splash_text_secondary">#B3E8EAFF</color>
+    <color name="splash_orb">#14FFFFFF</color>
+    <color name="splash_card_fill">#26FFFFFF</color>
+    <color name="splash_card_stroke">#40FFFFFF</color>
+    <color name="splash_logo_ring">#99FFFFFF</color>
+    <color name="splash_logo_inner">#33FFFFFF</color>
+
+    <!-- Legacy / unused by new splash layout -->
+    <color name="splash_frame_background">#3811AA22</color>
+    <color name="splash_frame_stroke">#FF000000</color>
+    <color name="splash_shape_gray">#FFD9D9D9</color>
+    <color name="splash_rectangle_gray">#80D9D9D9</color>
+</resources>

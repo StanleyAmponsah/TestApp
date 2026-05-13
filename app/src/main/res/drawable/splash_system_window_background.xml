@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same gradient + soft orbs as activity_splash (window + Android 12+ system splash). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/splash_screen_root_bg" />
+
+    <item
+        android:width="320dp"
+        android:height="320dp"
+        android:gravity="top|end"
+        android:right="-100dp"
+        android:top="-120dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/splash_orb" />
+        </shape>
+    </item>
+
+    <item
+        android:width="280dp"
+        android:height="280dp"
+        android:bottom="-72dp"
+        android:gravity="bottom|start"
+        android:left="-80dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/splash_orb" />
+        </shape>
+    </item>
+</layer-list>

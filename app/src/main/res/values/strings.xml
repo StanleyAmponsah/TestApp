@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">TestApp</string>
+    <string name="splash_title">TestApp</string>
+    <string name="splash_tagline">Sign in securely. Stay connected.</string>
+
+    <string name="auth_screen_title">TestApp</string>
+    <string name="auth_identifier_hint">Email or mobile number</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_password_requirements">At least 8 characters with uppercase, lowercase, a number, and a symbol.</string>
+    <string name="auth_confirm_password_hint">Confirm password</string>
+    <string name="auth_log_in">Log in</string>
+    <string name="auth_sign_up">Create account</string>
+    <string name="auth_go_create_account">New here? Create an account</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_error_email_required">Enter your email</string>
+    <string name="auth_error_identifier_required">Enter your email or phone number</string>
+    <string name="auth_error_identifier_invalid">Enter a valid email address, or the phone number you used when you signed up.</string>
+    <string name="auth_error_email_invalid">Enter a valid email address (e.g. name@example.com).</string>
+    <string name="auth_error_password_required">Enter your password</string>
+    <string name="auth_error_password_short">Use at least 6 characters</string>
+    <string name="auth_error_password_weak_short">Use at least 8 characters.</string>
+    <string name="auth_error_password_weak_upper">Add at least one capital letter (A–Z).</string>
+    <string name="auth_error_password_weak_lower">Add at least one lowercase letter (a–z).</string>
+    <string name="auth_error_password_weak_digit">Add at least one number (0–9).</string>
+    <string name="auth_error_password_weak_symbol">Add at least one symbol (e.g. ! @ # $).</string>
+    <string name="auth_error_password_mismatch">Passwords do not match</string>
+    <string name="auth_error_generic">Something went wrong. Try again.</string>
+    <string name="auth_error_phone_not_registered">No account found for this phone number.</string>
+    <string name="auth_reset_email_sent">If an account exists for this email, a reset link has been sent.</string>
+    <string name="auth_reset_sms_sent">Enter the code we sent by SMS.</string>
+    <string name="auth_password_updated">Password updated. Sign in with your new password.</string>
+    <string name="auth_dialog_forgot_title">Reset password</string>
+    <string name="auth_dialog_forgot_email_tab">Email</string>
+    <string name="auth_dialog_forgot_phone_tab">Phone (SMS)</string>
+    <string name="auth_dialog_send_reset">Send reset link</string>
+    <string name="auth_dialog_send_sms">Send SMS code</string>
+    <string name="auth_dialog_otp_hint">SMS code</string>
+    <string name="auth_dialog_new_password">New password</string>
+    <string name="auth_dialog_confirm_new_password">Confirm new password</string>
+    <string name="auth_dialog_submit_new_password">Update password</string>
+
+    <string name="create_account_name_hint">Full name</string>
+    <string name="create_account_phone_hint">Mobile number</string>
+    <string name="create_account_error_name_required">Enter your name</string>
+    <string name="create_account_error_phone_invalid">Enter exactly 9 digits for your Ghana number.</string>
+    <string name="create_account_error_email_in_use">That email is already registered.</string>
+    <string name="create_account_error_phone_in_use">That phone number is already registered.</string>
+    <string name="create_account_sms_title">Verify your phone</string>
+    <string name="create_account_sms_message">Enter the verification code sent to your phone. This links your number for login and password recovery by SMS.</string>
+    <string name="create_account_sms_link_failed">Could not verify this phone number. Your account was not created.</string>
+
+    <string name="main_welcome">You are signed in.</string>
+</resources>

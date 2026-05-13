@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="auth_brand_top_left_margin_top">8dp</dimen>
+    <dimen name="auth_content_clearance_below_brand">48dp</dimen>
+    <dimen name="splash_brand_top_margin">28dp</dimen>
+    <dimen name="splash_wordmark_margin_top">12dp</dimen>
+</resources>

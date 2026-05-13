@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TestApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.TestApp" parent="Base.Theme.TestApp" />
+
+    <!-- In-app splash (after system handoff): same pixels as the launch frame. -->
+    <style name="Theme.TestApp.Splash" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@drawable/splash_system_window_background</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
+    </style>
+
+    <!--
+      Android 12+ mandatory launch frame: mirror splash_system_window_background + hero icon
+      exactly, then postSplashScreenTheme hands off to Theme.TestApp.Splash (same look).
+    -->
+    <style name="Theme.TestApp.Splash.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@drawable/splash_system_window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_system_launch_icon</item>
+        <item name="windowSplashScreenAnimationDuration">0</item>
+        <item name="windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.TestApp.Splash</item>
+    </style>
+</resources>

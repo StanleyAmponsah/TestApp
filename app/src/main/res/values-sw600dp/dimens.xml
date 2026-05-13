@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="auth_screen_edge_padding">32dp</dimen>
+    <dimen name="auth_form_max_width">520dp</dimen>
+
+    <dimen name="auth_brand_top_left_margin_top">20dp</dimen>
+    <dimen name="auth_brand_top_left_margin_start">24dp</dimen>
+    <dimen name="auth_brand_top_left_icon_size">40dp</dimen>
+    <dimen name="auth_brand_top_left_icon_corner">10dp</dimen>
+    <dimen name="auth_brand_top_left_icon_padding">8dp</dimen>
+    <dimen name="auth_content_clearance_below_brand">60dp</dimen>
+
+    <dimen name="splash_brand_top_margin">64dp</dimen>
+    <dimen name="splash_logo_card_size">120dp</dimen>
+    <dimen name="splash_logo_icon_inner_size">88dp</dimen>
+    <dimen name="splash_tagline_horizontal_margin">56dp</dimen>
+    <dimen name="splash_wordmark_margin_top">28dp</dimen>
+    <dimen name="splash_wordmark_margin_start">28dp</dimen>
+</resources>
